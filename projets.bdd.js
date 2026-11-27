@@ -157,5 +157,21 @@ const projetData = {
     "outils": ["affinity", "figma"],
     "prototype": "projet/proto.pdf",
   },
+      11: {
+    "color" : "#fcad79",
+      "cover": "st",
+    "name": "Startrack",
+    "categorie": "UX/UI Design",
+    "contexte": "Sur mon temps libre, j'ai conçu de Startrack, un projet personnel de réseau social musical centré sur les albums. J'ai défini le concept autour d'une checklist d'écoute : l'utilisateur coche ses albums et, s'il le souhaite, leurs morceaux, avec une barre de progression par artiste pour suivre sa discographie. J'ai réalisé les maquettes mobiles, construit l'arborescence et créé l'identité visuelle complète (logo, palette, typographie, composants).",
+    "objectifs": "L'objectif était de proposer une expérience simple et intuitive, qui rend le suivi de ses écoutes ludique et favorise le partage entre amis.",
+    "etapes": ["Création de l'identité visuelle complète", 
+      "Réalisation de l'architecture de l'information", 
+      "Mise en place d'un design system",
+      "Création de maquettes mobiles" ],
+    "soft_skills": ["Autonomie", "Créativité", ],
+    "hard_skills": ["UX/UI Design", "Maquette numérique", "Graphisme", "Prototypage"],
+    "outils": ["affinity", "figma"],
+    "prototype": "projet/Startrack.pdf",
+  },
 
 }
